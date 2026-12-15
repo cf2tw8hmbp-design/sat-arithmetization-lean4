@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si vous utilisez cette étude ou cette preuve formelle dans vos travaux, merci de la citer comme suit."
+authors:
+  - family-names: "TESAN"
+    given-names: "Guillaume"
+title: "La problématique de P, NP et SAT : Étude exploratoire d’une méthode de comptage homogène et d’arithmétisation exacte"
+version: 1.0.0
+date-released: 2026-12-15
+keywords:
+  - SAT
+  - 3SAT
+  - P vs NP
+  - Arithmétisation polynomiale
+  - Lean 4
+  - Vérification formelle
